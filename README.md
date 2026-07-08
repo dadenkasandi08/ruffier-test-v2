@@ -1,7 +1,7 @@
 # ruffier-test-v2
-This is an app that use to find out about users cardiovascular index.
+## This is an app that use to find out about users cardiovascular index.
 Files:
-- instr.py
-- main_app.py
+- *instr.py*
+- *main_app.py*
 
-Librariy: PyQt5
+Librariy: **PyQt5**
